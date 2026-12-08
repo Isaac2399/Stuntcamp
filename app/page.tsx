@@ -70,9 +70,9 @@ export default function Home() {
       </header>
 
       <section className="rounded-2xl border border-amber-700/30 bg-accent px-4 py-4 text-sm leading-relaxed text-accent-foreground sm:px-5">
-        El depósito todavía no está abierto. Faltan el nombre del agricultor, la fecha de
-        la venta y la conexión con Trustless Work. Esta página es el acuerdo, para leerlo
-        y probar los números. No es una escritura ni una inscripción en el Registro Nacional.
+        El contrato que mueve el USDC es el de Soroban en contracts/tanda. Esta pantalla
+        explica la tanda y prueba los números. Aún no está desplegado: falta la dirección
+        Stellar del agricultor. No es una escritura ni una inscripción en el Registro Nacional.
       </section>
 
       <section className="grid items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">

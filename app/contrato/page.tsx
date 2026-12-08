@@ -38,9 +38,21 @@ export default function ContratoPage() {
           Contrato de la tanda de chayote
         </h1>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          Acuerdo de campaña entre el agricultor y quien deposita USDC. No es una
-          escritura ni una inscripción en el Registro Nacional. El depósito se abre
-          cuando estén la billetera del agricultor y Trustless Work.
+          El contrato que se ejecuta es un contrato Soroban en Stellar, en{" "}
+          <span className="font-medium text-foreground">contracts/tanda</span>. Quien
+          deposita USDC llama a <span className="font-medium text-foreground">deposit</span>.
+          El agricultor llama a{" "}
+          <span className="font-medium text-foreground">confirm_planting</span> y ahí sale
+          el 40%. Cuando los colones de la venta ya son USDC,{" "}
+          <span className="font-medium text-foreground">deposit_sale</span> guarda ese monto
+          y <span className="font-medium text-foreground">settle</span> cierra la tanda.
+          Cada participación cobra con <span className="font-medium text-foreground">claim</span>.
+          Pasarla a otra dirección es{" "}
+          <span className="font-medium text-foreground">transfer_share</span>, sin otro precio.
+        </p>
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          Aún no está desplegado. Falta la dirección Stellar del agricultor. No es una
+          escritura ni una inscripción en el Registro Nacional.
         </p>
 
         <dl className="mt-8 grid gap-4 border-y border-border py-6 sm:grid-cols-2">

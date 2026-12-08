@@ -60,6 +60,9 @@ function round2(value: number) {
   return Math.round((value + Number.EPSILON) * 100) / 100
 }
 
+// Misma fórmula que contracts/tanda: capital de vuelta más el 40% de la utilidad,
+// medido sobre el tope de $1,000. Si la venta no cubre el costo, cada depósito
+// recupera venta * depósito / 2000.
 export function settle(
   sale: number,
   deposit: number,
