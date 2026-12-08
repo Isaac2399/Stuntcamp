@@ -6,14 +6,20 @@ El agricultor ya pagó $2,000. La venta esperada es de unos $2,300. Se ofrecen c
 
 La página muestra el acuerdo, los hitos y una calculadora de escenarios. El depósito en Trustless Work todavía no está conectado.
 
-## Cómo verlo
+## Cómo verlo en tu máquina
+
+En la carpeta del repositorio:
 
 ```bash
+git pull
 npm install
 npm run dev
 ```
 
 Abre la dirección que imprime Next.js.
+
+- `/` es la tanda: el resumen, los hitos y la calculadora.
+- `/contrato` es el texto del contrato. Desde ahí se puede imprimir o guardar como PDF.
 
 ```bash
 npm run check
